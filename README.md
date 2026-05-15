@@ -8,7 +8,7 @@ Jan-Aushadhi Finder is a healthcare-focused web application designed to help use
 
 # Live Demo
 
-🔗 https://jan-ausshadifinder.onrender.com
+🔗 https://jan-ausshadi-finder-project.onrender.com/
 
 ---
 
