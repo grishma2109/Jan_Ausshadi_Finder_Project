@@ -14,7 +14,7 @@ Jan-Aushadhi Finder is a healthcare-focused web application designed to help use
 
 # GitHub Repository
 
-🔗 https://github.com/grishma2109/Jan_Ausshadi_Finder
+🔗 https://github.com/grishma2109/Jan_Ausshadi_Finder_Project
 
 ---
 
